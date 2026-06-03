@@ -1,0 +1,120 @@
+# =============================================================================
+# Apache Airflow — .gitignore
+# =============================================================================
+
+# -------------------------------------
+# ⚠️  CREDENTIALS — NEVER COMMIT THESE
+# -------------------------------------
+.env
+.env.*
+*.env
+secrets/
+
+# Allow the example template to be committed
+!.env.example
+
+# -------------------------------------
+# Airflow auto-generated directories
+# -------------------------------------
+logs/
+# Keep the directory tracked but ignore its contents
+!logs/.gitkeep
+
+# Airflow SQLite metadata DB (if used locally)
+airflow.db
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+
+# -------------------------------------
+# Docker
+# -------------------------------------
+# Docker volumes are managed by Docker, not git
+# Ignore any local override compose files
+docker-compose.override.yml
+docker-compose.local.yml
+
+# -------------------------------------
+# Python
+# -------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Jupyter Notebooks (checkpoints)
+.ipynb_checkpoints/
+
+# -------------------------------------
+# IDE & Editor files
+# -------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+
+# -------------------------------------
+# OS-generated files
+# -------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+
+# -------------------------------------
+# Data files (optional — remove if you
+# want to track sample/test data)
+# -------------------------------------
+*.csv
+*.parquet
+*.json
+*.sqlite
+*.db
